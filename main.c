@@ -20,7 +20,7 @@ int main() {
     tong_tien_dien=k*2834;
   }
   else{
-    tong_tien_dien=2927LL*(k-400);
+    tong_tien_dien=k*2927;
   }
   printf("%lld",tong_tien_dien);
   return 0;
