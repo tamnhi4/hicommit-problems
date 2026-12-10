@@ -4,7 +4,7 @@ int main() {
   double w,h,BMI;
   char *ketqua;
   scanf("%lf%lf",&w,&h);
-  BMI=(w/(h/100))*(w/(h/100));
+  BMI=w/((h/100)*(h/100));
   if(BMI<18.5){
     ketqua="UNDERWEIGHT";
   }
