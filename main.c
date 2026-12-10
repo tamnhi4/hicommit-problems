@@ -2,7 +2,7 @@
 
 int main() {
 
-  int k(k>0),tong tien dien;
+  int k(k>=0),tong tien dien;
   scanf("%d",&k)
   if(k<=50){
     tong tien dien=k*1678;
