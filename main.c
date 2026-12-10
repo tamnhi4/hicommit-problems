@@ -11,7 +11,7 @@ int main() {
   else if(BMI>=18.5&&BMI<24.99){
     ketqua="NORMAL";
   }
-  else if(BMI>=25&&BMI<30){
+  else if(BMI>=24.99&&BMI<30){
     ketqua="OVERWEIGHT";
   }
   else{
