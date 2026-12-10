@@ -22,6 +22,6 @@ int main() {
   else{
     tong_tien_dien=2927LL*(k-400);
   }
-  printf("%lld",tong tien dien);
+  printf("%lld",tong_tien_dien);
   return 0;
 }
