@@ -2,7 +2,7 @@
 
 int main() {
   double w,h,BMI;
-  char ketqua;
+  char *ketqua;
   scanf("%lf%lf",&w,&h);
   BMI=(w/(h/100))*(w/(h/100));
   if(BMI<18.5){
@@ -17,6 +17,6 @@ int main() {
   else{
     ketqua="OBESE";
   }
-  printf("%s",ketqua);
+  printf("%s",*ketqua);
   return 0;
 }
