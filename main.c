@@ -17,6 +17,6 @@ int main() {
   else{
     ketqua="OBESE";
   }
-  printf("%s",*ketqua);
+  printf("%s",ketqua);
   return 0;
 }
