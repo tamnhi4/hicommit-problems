@@ -16,6 +16,6 @@ int main() {
   else{
     printf("OBESE");
   }
-  printf("%lf%lf%lf%lf",UNDERWEIGHT,NORMAL,OVERWEIGHT,OBESE)
+  printf("%lf%lf%lf%lf",UNDERWEIGHT,NORMAL,OVERWEIGHT,OBESE);
   return 0;
 }
