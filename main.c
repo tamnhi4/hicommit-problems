@@ -1,21 +1,21 @@
 #include <stdio.h>
 
 int main() {
-  float w,h,BMI;
+  double w,h,BMI;
   char ketqua;
-  scanf("%f%f",&w,&h);
+  scanf("%lf%lf",&w,&h);
   BMI=(w/(h/100))*(w/(h/100));
   if(BMI<18.5){
-    ketqua=UNDERWEIGHT;
+    ketqua="UNDERWEIGHT";
   }
   else if(BMI>=18.5&&BMI<25){
-    ketqua=NORMAL;
+    ketqua="NORMAL";
   }
   else if(BMI>=25&&BMI<30){
-    ketqua=OVERWEIGHT;
+    ketqua="OVERWEIGHT";
   }
   else{
-    ketqua=OBESE;
+    ketqua="OBESE";
   }
   printf("%s",ketqua);
   return 0;
