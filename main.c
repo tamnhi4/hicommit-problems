@@ -3,32 +3,30 @@
 int main() {
 
   float dtb;
-  char loai[10];
   scanf("%f",&dtb);
   if (dtb>=9&&dtb<=10){
-    printf(loai="A");
+    printf("A");
   }
   else if(dtb>=8.0&&dtb<=8.9){
-    printf(loai="B+");
+    printf("B+");
   }
   else if(dtb>=7.0&&dtb<=7.9){
-    printf(loai="B");
+    printf("B");
   }
   else if(dtb>=6.5&&dtb<=6.9){
-    printf(loai="C+");
+    printf("C+");
   }
   else if(dtb>=5.5&&dtb<=6.4){
-    printf(loai="C");
+    printf("C");
   }
   else if(dtb>=5.0&&dtb<=5.4){
-    printf(loai="D+");
+    printf("D+");
   }
   else if(dtb>=4.0&&dtb<=4.9){
-    printf(loai="D");
+    printf("D");
   }
   else{
-    printf(loai="F");
+    printf("F");
   }
-  printf("%s",loai);
   return 0;
 }
