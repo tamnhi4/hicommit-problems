@@ -18,7 +18,7 @@ int main() {
     }
   }
   if(m>=1&&m<=12&&d>=1&&d<=day){
-    print("VALID");
+    printf("VALID");
   }
   else{
     print("INVALID");
