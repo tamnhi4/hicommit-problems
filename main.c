@@ -2,12 +2,12 @@
 
 int main() {
   int m,d,y;
-  scanf("%d%d%d",&m,&d,&y);
-  if(m==1||m==3m==5||m==7||m==8||m==10||m==12){
+  scanf("%d%ld%d",&m,&d,&y);
+  if(m==1||m==3||m==5||m==7||m==8||m==10||m==12){
     day=31;
   }
   else if(m==4||m==6||m==9||m==11){
-    day=30
+    day=30;
   }
   else if(m==2){
     if(y%400==0||(y%4==0&&y%100!=0)){
