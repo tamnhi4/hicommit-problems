@@ -29,6 +29,6 @@ int main() {
   else{
     loai='F';
   }
-  printf("%s",loai);
+  printf("%c",loai);
   return 0;
 }
