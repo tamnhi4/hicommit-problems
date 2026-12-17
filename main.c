@@ -3,9 +3,14 @@
 int main() {
   int n,dem;
   scanf("%d",&n);
-  for(int i=0;i<=n;i=i+1){
-    dem=dem+1;
+  dem=0;
+  do{
+    n=0;
+    dem=1;
   }
+    while(n>0){
+    dem++;
+    }
   printf("%d",dem);
   return 0;
 }
