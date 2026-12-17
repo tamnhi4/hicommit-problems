@@ -1,12 +1,18 @@
 #include <stdio.h>
 
 int main() {
-  int n,S;
+  long long n;
+  int S;
   S=0;
-  scanf("%d",&n);
+  scanf("%lld",&n);
+  if(n==0){
+  S=1;
+  }
+  else{
   for(int i=0;i<=n;i++){
     n=n/10;
     S=S+i;
+  }
   }
   return 0;
 }
