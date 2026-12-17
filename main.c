@@ -3,7 +3,7 @@
 int main() {
   int m,d,y;
   scanf("%d%d%d",&m,&d,&y);
-  if(m==1||m==3||m==5||m==7||m==8||m==10||m==12){
+  if(m==1||m==3m==5||m==7||m==8||m==10||m==12){
     day=31;
   }
   else if(m==4||m==6||m==9||m==11){
@@ -21,7 +21,7 @@ int main() {
     printf("VALID");
   }
   else{
-    print("INVALID");
+    printf("INVALID");
   }
   return 0;
 }
