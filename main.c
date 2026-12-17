@@ -3,8 +3,8 @@
 int main() {
 
   float dtb;
-  char *loai;
-  scanf("%d",&dtb);
+  char loai;
+  scanf("%f",&dtb);
   if (dtb>=9&&dtb<=10){
     loai='A';
   }
