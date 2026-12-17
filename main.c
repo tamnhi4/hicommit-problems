@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  int m,d,y;
+  int m,d,y,day;
   scanf("%d%d%d",&m,&d,&y);
   if(m==1||m==3||m==5||m==7||m==8||m==10||m==12){
     day=31;
