@@ -9,9 +9,9 @@ int main() {
        S=1;
   }
     else{
-      while(!=0){
+      while(n!=0){
        n=n/10;
-       S=S+i;
+       S++;
   }
   }
   printf("%d",S);
