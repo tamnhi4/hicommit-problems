@@ -17,5 +17,6 @@ int main() {
     }
   }
        printf("%d%d%d",demDuong,demAm,bangKhong);
+  printf("\n");
   return 0;
 }
