@@ -14,6 +14,6 @@ int main() {
       bangKhong=bangKhong+i;
     }
   }
-  printf("%d%d%d",demDuong,demAm,bangKhong);
+  printf("%d%d%d",demDuong\n,demAm\n,bangKhong);
   return 0;
 }
