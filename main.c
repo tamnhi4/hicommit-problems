@@ -9,9 +9,9 @@ int main() {
   nguyenTo==1;
   for(int i=2;i*i<=n;i++){
     if(n%i==0){
-      nguyento=0;
+      nguyenTo=0;
     }
-    if(nguyento==1){
+    if(nguyenTo==1){
       printf("YES");
     }
     else{
