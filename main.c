@@ -4,7 +4,7 @@ int main() {
   int a,b,x;
   scanf("%d%d",&a,&b);
   while(b!=0){
-    x=a%b
+    x=a%b;
     a=b;
     b=x;
   }
