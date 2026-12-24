@@ -4,11 +4,11 @@ int main() {
   int n;
   scanf("%d",&n);
   while(n>0){
-    if(n>1&&n%2==o){
-      printf("YES";)
+    if(n>1&&n%2==0){
+      printf("YES");
     }
     else{
-      printf("NO";)
+      printf("NO");
     }
   }
   return 0;
