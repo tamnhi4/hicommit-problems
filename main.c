@@ -9,7 +9,7 @@ int main() {
   }
   int nguyenTo = 1;
   for(int i=2;i*i<=n;i++){
-    if(n%1==0){
+    if(n%i==0){
       nguyenTo = 0;
       break;
     }
