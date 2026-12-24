@@ -5,13 +5,13 @@ int main() {
   scanf("%d",&n);
   for(int i=0;i<=n;i++){
     if(n>0){
-      demDuong=demDuong+1;
+      demDuong=demDuong+i;
     }
     else if(n<0){
-      demAm=demAm+1;
+      demAm=demAm+i;
     }
     else{
-      bangKhong=bangKhong+1;
+      bangKhong=bangKhong+i;
     }
   }
   printf("%d%d%d",demDuong,demAm,bangKhong);
