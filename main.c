@@ -1,20 +1,21 @@
 #include <stdio.h>
 
 int main() {
-  int n,demDuong=0,demAm=0,bangKhong=0;
+  int n,m;
+  int demDuong=0,demAm=0,bangKhong=0;
   scanf("%d",&n);
   for(int i=0;i<=n;i++){
-    if(n>0){
-      demDuong=demDuong+i;
+    scanf("%d",&m);
+    if(m>0){
+      demDuong++;
     }
-    else if(n<0){
-      demAm=demAm+i;
+    else if(m<0){
+      demAm++;
     }
     else{
-      bangKhong=bangKhong+i;
+      bangKhong++;
     }
-     printf("%d%d%d",demDuong,demAm,bangKhong);
   }
-  printf("\n");
+       printf("%d%d%d",demDuong,demAm,bangKhong);
   return 0;
 }
