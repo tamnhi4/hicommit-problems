@@ -1,7 +1,7 @@
 #include <stdio.h>
 int digitSum(int n);
 int main() {
-  int a, b,n;
+  int a, b;
   int s1,s2;
   scanf("%d%d",&a,&b);
   s1= digitSum(a);
@@ -10,7 +10,7 @@ int main() {
   return 0;
 }
 int digitSum(int n){
-  int d,n;
+  int d;
   int sum=0;
   while(n>0){
     d=n%10;
