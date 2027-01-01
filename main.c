@@ -3,7 +3,7 @@ int max2(int a, int b);
 int max3(int a, int b, int c);
 int main() {
   int a,b,c;
-  int h,b;
+  int max,maxmax;
   scanf("%d%d%d",&a,&b,&c);
   max=max2(a,b);
   maxmax=max3(a,b,c);
@@ -11,7 +11,6 @@ int main() {
   return 0;
 }
 int max2(int a, int b){
-  int a,b;
   int max;
   if(a>b){
     max=a;
@@ -22,7 +21,6 @@ int max2(int a, int b){
   return max;
 }
 int max3(int a, it b, int c){
-  int a,b,c;
   int maxmax;
   while(a=max||b=max){
     if(c>max);
