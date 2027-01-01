@@ -22,13 +22,12 @@ int max2(int a, int b){
 }
 int max3(int a, int b, int c){
   int maxmax;
-  int max2;
-  while(a=max2||b=max2){
-    if(c>max2);
-    maxmax=c;
+  int m;
+  m=max2(a,b);
+    if(c>m);
+    return c;
   }
   else{
-    maxmax=max2;
+    return m;
   }
-  return maxmax;
 }
