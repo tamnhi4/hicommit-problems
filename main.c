@@ -7,7 +7,7 @@ int main() {
   scanf("%d%d%d",&a,&b,&c);
   m=max2(a,b);
   mx=max3(a,b,c);
-  printf("%d %d",m,mx);
+  printf("%d %d",mx);
   return 0;
 }
 int max2(int a, int b){
