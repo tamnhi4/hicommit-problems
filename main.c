@@ -4,9 +4,9 @@ int main() {
   int x;
   int k;
   int inc;
-  inc=increase(x,k);
   scanf("%d",&x);
   scanf("%d",&k);
+   inc=increase(x,k);
   printf("%d %d",x,inc);
   return 0;
 }
