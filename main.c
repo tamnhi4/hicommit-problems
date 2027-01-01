@@ -20,7 +20,7 @@ int max2(int a, int b){
   }
   return max;
 }
-int max3(int a, it b, int c){
+int max3(int a, int b, int c){
   int maxmax;
   while(a=max||b=max){
     if(c>max);
