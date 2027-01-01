@@ -4,7 +4,7 @@ int main() {
   int a, b;
   int S;
   S= subtract(a,b);
-  printf("%d",hieu);
+  printf("%d",S);
   return 0;
 }
 int subtract(int a, int b){
