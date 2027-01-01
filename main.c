@@ -10,6 +10,6 @@ int main() {
 int subtract(int a, int b){
   scanf("%d",&a);
   scanf("%d",&b);
-  S = a-b;
+    S= a-b;
   return S;
 }
