@@ -4,18 +4,18 @@ int main() {
   int a, b,n;
   int s1,s2;
   scanf("%d%d",&a,&b);
-  s1= digitSum(n);
-  s2= digitSum(n);
+  s1= digitSum(a);
+  s2= digitSum(b);
   printf("%d %d",s1,s2);
   return 0;
 }
 int digitSum(int n){
-  int d;
+  int d,n;
   int sum=0;
   while(n>0){
     d=n%10;
     sum=sum+d;
-    d=n/10;
+    n=n/10;
   }
   return sum;
 }
