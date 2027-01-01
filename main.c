@@ -1,25 +1,21 @@
 #include <stdio.h>
 int digitSum(int n);
 int main() {
-  int a, b;
+  int a, b,n;
   int s;
   scanf("%d%d",&a,&b);
-  s= digitSum(n);
-  printf("%d %d",a,b);
+  s1= digitSum(n);
+  s2= digitSum(n);
+  printf("%d %d",s1,s2);
   return 0;
 }
 int digitSum(int n){
-  int a,b;
-  int s=0;
+  int d;
+  int sum=0;
   while(n>0){
-    a=n%10;
-    s=s+a;
-    a=n/10;
+    d=n%10;
+    sum=s+d;
+    d=n/10;
   }
-  while(n>0){
-    b=n%10;
-    s=s+b;
-    b=n/10;
-  }
-  return s;
+  return sum;
 }
