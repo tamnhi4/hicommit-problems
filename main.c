@@ -7,12 +7,11 @@ int main() {
   inc=increase(x,k);
   scanf("%d",&x);
   scanf("%d",&k);
-  printf("%d",x);
-  printf("%d",inc);
+  printf("%d %d",x,inc);
   return 0;
 }
 int increase(int x, int k){
   int inc;
-  inc=x+k;
+  inc= x + k;
   return inc;
 }
